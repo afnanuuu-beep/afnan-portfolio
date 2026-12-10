@@ -128,83 +128,61 @@
         </div>
     </header>
 
-    <!-- Hero Section with Photo Integration -->
+    <!-- Hero Section -->
     <section id="about" class="relative overflow-hidden bg-grid-pattern pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-slate-200/80 dark:border-slate-800/80">
         <!-- Decorative Ambient Glow -->
         <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[42rem] h-[20rem] bg-brand-500/10 dark:bg-brand-500/15 blur-3xl rounded-full pointer-events-none"></div>
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <!-- Left Content Area (7 Cols) -->
-                <div class="lg:col-span-7 space-y-6 order-2 lg:order-1">
-                    <!-- Status Pill -->
-                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
-                        <span class="relative flex h-2.5 w-2.5">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
-                        </span>
-                        <span class="text-xs font-medium text-slate-700 dark:text-slate-300">Lahore, Pakistan &bull; Global Enterprise Delivery (US &amp; Singapore)</span>
-                    </div>
-
-                    <div class="space-y-3">
-                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.1]">
-                            Afnan Akhtar
-                        </h1>
-                        <p class="text-lg sm:text-xl font-semibold text-brand-600 dark:text-brand-400 font-mono">
-                            Principal Software Engineer &bull; .NET Core &amp; Enterprise Architect
-                        </p>
-                    </div>
-
-                    <!-- Core Stack Badges -->
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">.NET / ASP.NET Core</span>
-                        <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">C#</span>
-                        <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">REST APIs &amp; Microservices</span>
-                        <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">SQL Server</span>
-                        <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">Apache Kafka</span>
-                        <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">Angular</span>
-                        <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-brand-100/80 dark:bg-brand-950/80 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800">AI &amp; Prompt Engineering</span>
-                    </div>
-
-                    <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-                        Principal Software Engineer with <strong class="text-slate-900 dark:text-white font-semibold">11+ years of experience</strong> architecting, scaling, and delivering mission-critical enterprise web applications and distributed systems. Proven track record leading teams of <strong class="text-slate-900 dark:text-white font-semibold">10+ engineers</strong>, optimizing high-throughput APIs, and shipping complex CRM, fintech loan, and government healthcare platforms.
-                    </p>
-
-                    <!-- Quick Action Buttons -->
-                    <div class="flex flex-wrap items-center gap-3 pt-2">
-                        <a href="https://www.linkedin.com/in/afnan-akhtar-209043a3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white font-semibold text-sm shadow-lg shadow-[#0A66C2]/20 transition-all">
-                            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-                            <span>Connect on LinkedIn</span>
-                        </a>
-
-                        <button onclick="copyText('afnan.akhtar@yahoo.com', 'Email address')" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 font-semibold text-sm border border-slate-200 dark:border-slate-800 shadow-sm transition-all">
-                            <svg class="w-4 h-4 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                            <span>Copy Email</span>
-                        </button>
-
-                        <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 dark:bg-white hover:bg-slate-800 dark:hover:bg-slate-100 text-white dark:text-slate-900 font-semibold text-sm transition-all">
-                            <span>Explore Case Studies</span>
-                        </a>
-                    </div>
+            <div class="max-w-4xl space-y-6">
+                <!-- Status Pill -->
+                <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+                    <span class="relative flex h-2.5 w-2.5">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                    </span>
+                    <span class="text-xs font-medium text-slate-700 dark:text-slate-300">Lahore, Pakistan &bull; Global Enterprise Delivery (US &amp; Singapore)</span>
                 </div>
 
-                <!-- Right Picture Area (5 Cols) -->
-                <div class="lg:col-span-5 flex justify-center order-1 lg:order-2">
-                    <div class="relative group w-full max-w-[340px] sm:max-w-[380px]">
-                        <!-- Decorative glow behind image -->
-                        <div class="absolute -inset-1.5 bg-gradient-to-tr from-brand-600 via-indigo-500 to-purple-500 rounded-3xl blur-md opacity-40 group-hover:opacity-60 transition duration-500"></div>
-                        
-                        <!-- Image Container -->
-                        <div class="relative bg-white dark:bg-slate-900 p-3 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden aspect-[3/4]">
-                            <img src="afnan-profile.jpg" alt="Afnan Akhtar" class="w-full h-full object-cover rounded-2xl grayscale-[15%] group-hover:grayscale-0 transition duration-500">
-                            
-                            <!-- Overlay Pill -->
-                            <div class="absolute bottom-6 left-6 right-6 backdrop-blur-md bg-slate-950/75 border border-white/10 px-4 py-2.5 rounded-xl text-center">
-                                <span class="text-xs font-mono font-semibold text-brand-400 tracking-wider uppercase block">Afnan Akhtar</span>
-                                <span class="text-[10px] text-slate-300 font-medium">Principal Software Engineer</span>
-                            </div>
-                        </div>
-                    </div>
+                <div class="space-y-3">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.1]">
+                        Afnan Akhtar
+                    </h1>
+                    <p class="text-lg sm:text-xl font-semibold text-brand-600 dark:text-brand-400 font-mono">
+                        Principal Software Engineer &bull; .NET Core &amp; Enterprise Architect
+                    </p>
+                </div>
+
+                <!-- Core Stack Badges -->
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">.NET / ASP.NET Core</span>
+                    <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">C#</span>
+                    <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">REST APIs &amp; Microservices</span>
+                    <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">SQL Server</span>
+                    <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">Apache Kafka</span>
+                    <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-200/70 dark:bg-slate-800/90 text-slate-800 dark:text-slate-200 border border-slate-300/60 dark:border-slate-700/80">Angular</span>
+                    <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-brand-100/80 dark:bg-brand-950/80 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800">AI &amp; Prompt Engineering</span>
+                </div>
+
+                <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
+                    Principal Software Engineer with <strong class="text-slate-900 dark:text-white font-semibold">11+ years of experience</strong> architecting, scaling, and delivering mission-critical enterprise web applications and distributed systems. Proven track record leading teams of <strong class="text-slate-900 dark:text-white font-semibold">10+ engineers</strong>, optimizing high-throughput APIs, and shipping complex CRM, fintech loan, and government healthcare platforms.
+                </p>
+
+                <!-- Quick Action Buttons -->
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                    <a href="https://www.linkedin.com/in/afnan-akhtar-209043a3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white font-semibold text-sm shadow-lg shadow-[#0A66C2]/20 transition-all">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                        <span>Connect on LinkedIn</span>
+                    </a>
+
+                    <button onclick="copyText('afnan.akhtar@yahoo.com', 'Email address')" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 font-semibold text-sm border border-slate-200 dark:border-slate-800 shadow-sm transition-all">
+                        <svg class="w-4 h-4 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        <span>Copy Email</span>
+                    </button>
+
+                    <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 dark:bg-white hover:bg-slate-800 dark:hover:bg-slate-100 text-white dark:text-slate-900 font-semibold text-sm transition-all">
+                        <span>Explore Case Studies</span>
+                    </a>
                 </div>
             </div>
 
@@ -231,4 +209,628 @@
                     <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Hands-on architectural guidance</div>
                 </div>
                 <div class="col-span-2 sm:col-span-1 p-5 rounded-2xl bg-white dark:bg-slate-900/80 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:border-brand-500/50 transition-colors">
-                    <div class="text-3xl
+                    <div class="text-3xl sm:text-4xl font-extrabold text-sky-600 dark:text-sky-400">9+</div>
+                    <div class="text-sm font-semibold text-slate-900 dark:text-white mt-1">Years SQL Server</div>
+                    <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">T-SQL, Stored Procs &amp; Tuning</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorized Technical Skills -->
+    <section id="skills" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+                <span class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-semibold">Capabilities &amp; Stack</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-1">Technical Skills</h2>
+                <p class="text-slate-600 dark:text-slate-400 mt-2 max-w-2xl">Full-lifecycle enterprise engineering expertise spanning distributed backend architectures, relational data modeling, modern frontends, and AI-accelerated workflows.</p>
+            </div>
+
+            <!-- Interactive Skill Search / Filter -->
+            <div class="relative w-full md:w-72">
+                <input type="text" id="skill-search" placeholder="Filter skills (e.g. Kafka, C#, AI)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500">
+                <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </div>
+        </div>
+
+        <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+            <!-- Skill cards injected cleanly via JS for search interactivity -->
+        </div>
+    </section>
+
+    <!-- Interactive Career Experience Timeline -->
+    <section id="experience" class="py-16 sm:py-24 bg-slate-100/70 dark:bg-slate-900/40 border-y border-slate-200/80 dark:border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-semibold">Career Trajectory</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-1">Professional Experience</h2>
+                <p class="text-slate-600 dark:text-slate-400 mt-2 max-w-2xl">Over a decade of progressive technical leadership delivering enterprise software for US and Singapore organizations.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Left Company Selector Tabs -->
+                <div class="lg:col-span-4 flex flex-col gap-3" id="experience-tabs">
+                    <button data-exp="aircode" class="exp-tab active text-left p-5 rounded-2xl border transition-all bg-white dark:bg-slate-900 border-brand-500 shadow-md">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-mono font-semibold px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300">Sep 2024 – Present</span>
+                            <span class="text-xs text-slate-400 font-mono">Current</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2.5">Aircode Technology</h3>
+                        <p class="text-sm font-medium text-brand-600 dark:text-brand-400">Principal Software Engineer (.NET Core)</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Project: AirViewX (US Enterprise CRM)</p>
+                    </button>
+
+                    <button data-exp="exd" class="exp-tab text-left p-5 rounded-2xl border transition-all bg-white/60 dark:bg-slate-900/50 border-slate-200 dark:border-slate-800 hover:border-brand-400">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-mono font-semibold px-2.5 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Apr 2021 – Sep 2024</span>
+                            <span class="text-xs text-slate-400 font-mono">3.5 yrs</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2.5">Excellence Delivered</h3>
+                        <p class="text-sm font-medium text-slate-600 dark:text-slate-300">Team Lead / Principal Software Engineer</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Project: Ruvena CRM &amp; Field Operations</p>
+                    </button>
+
+                    <button data-exp="universal" class="exp-tab text-left p-5 rounded-2xl border transition-all bg-white/60 dark:bg-slate-900/50 border-slate-200 dark:border-slate-800 hover:border-brand-400">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-mono font-semibold px-2.5 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Dec 2014 – Apr 2021</span>
+                            <span class="text-xs text-slate-400 font-mono">6+ yrs</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2.5">Universalogix Solutions</h3>
+                        <p class="text-sm font-medium text-slate-600 dark:text-slate-300">Senior Software Engineer</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Projects: Infocare (SG Gov), eLeave, Allscript</p>
+                    </button>
+                </div>
+
+                <!-- Right Detailed Role View -->
+                <div class="lg:col-span-8">
+                    <div id="experience-detail" class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm min-h-[26rem]">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Showcase -->
+    <section id="projects" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+                <span class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-semibold">Enterprise Portfolio</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-1">Projects</h2>
+                <p class="text-slate-600 dark:text-slate-400 mt-2 max-w-2xl">Production systems architected and delivered across CRM, FinTech loan origination, government healthcare, and enterprise operations.</p>
+            </div>
+
+            <!-- Domain Filter Pills -->
+            <div class="flex flex-wrap gap-2" id="project-filters">
+                <button data-filter="all" class="proj-filter active px-4 py-2 rounded-xl text-xs font-semibold bg-brand-600 text-white shadow-sm transition-all">All Systems (5)</button>
+                <button data-filter="crm" class="proj-filter px-4 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 transition-all">CRM &amp; FinTech</button>
+                <button data-filter="gov" class="proj-filter px-4 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 transition-all">Gov Healthcare</button>
+                <button data-filter="enterprise" class="proj-filter px-4 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 transition-all">Enterprise Apps</button>
+            </div>
+        </div>
+
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Project cards rendered dynamically -->
+        </div>
+    </section>
+
+    <!-- Education & Core Competencies -->
+    <section id="education" class="py-16 sm:py-24 bg-slate-100/70 dark:bg-slate-900/40 border-t border-slate-200/80 dark:border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Academic Credentials -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-semibold">Academic Foundation</span>
+                        <h2 class="text-3xl font-bold text-slate-900 dark:text-white mt-1">Education</h2>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-brand-100 dark:bg-brand-950 text-brand-600 dark:text-brand-400 flex items-center justify-center shrink-0 font-bold">
+                                    MCS
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 dark:text-white">Master of Computer Science (MCS)</h3>
+                                    <p class="text-sm text-slate-600 dark:text-slate-300 mt-0.5">COMSATS Institute of Technology, Sahiwal</p>
+                                </div>
+                            </div>
+                            <span class="inline-flex self-start sm:self-center px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-mono font-semibold text-slate-700 dark:text-slate-300">2014</span>
+                        </div>
+
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0 font-bold">
+                                    BSc
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 dark:text-white">Bachelor of Computer Science (BSc)</h3>
+                                    <p class="text-sm text-slate-600 dark:text-slate-300 mt-0.5">BZU Multan / Command Group of Colleges, Sahiwal</p>
+                                </div>
+                            </div>
+                            <span class="inline-flex self-start sm:self-center px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-mono font-semibold text-slate-700 dark:text-slate-300">2011</span>
+                        </div>
+
+                        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-sky-100 dark:bg-sky-950 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0 font-bold">
+                                    ICS
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold text-slate-900 dark:text-white">Intermediate in Computer Science (ICS)</h3>
+                                    <p class="text-sm text-slate-600 dark:text-slate-300 mt-0.5">BISE Multan</p>
+                                </div>
+                            </div>
+                            <span class="inline-flex self-start sm:self-center px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-mono font-semibold text-slate-700 dark:text-slate-300">2009</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leadership & Engineering Practices -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-semibold">Executive Strengths</span>
+                        <h2 class="text-3xl font-bold text-slate-900 dark:text-white mt-1">Leadership &amp; Practices</h2>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Bridging deep hands-on system architecture with stakeholder alignment, technical documentation (BRD/FSD), and high-velocity engineering mentorship.
+                        </p>
+                        <div class="flex flex-wrap gap-2 pt-1">
+                            <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200">Technical Leadership (10+ Devs)</span>
+                            <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200">Requirements Analysis</span>
+                            <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200">BRD / FSD Documentation</span>
+                            <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200">UML Architecture Diagrams</span>
+                            <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200">US &amp; SG Client Communication</span>
+                            <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200">Production Debugging</span>
+                            <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200">Application Testing</span>
+                            <span class="px-3 py-1.5 rounded-xl text-xs font-medium bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800">AI-Assisted Code Review</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Direct Connect Section -->
+    <section id="contact" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-brand-950 text-white p-8 sm:p-12 lg:p-14 border border-slate-800 shadow-2xl relative overflow-hidden">
+            <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-brand-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <span class="inline-block px-3 py-1 rounded-full bg-brand-500/20 border border-brand-400/30 text-brand-300 text-xs font-mono font-semibold">
+                        DIRECT CONTACT
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">
+                        Let’s Architect Your Next Enterprise System
+                    </h2>
+                    <p class="text-slate-300 text-base leading-relaxed">
+                        Available for Principal Software Engineering leadership, .NET Core / Microservices architecture consulting, and enterprise platform engineering discussions.
+                    </p>
+                    <div class="pt-2">
+                        <a href="https://www.linkedin.com/in/afnan-akhtar-209043a3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white font-semibold text-sm shadow-lg transition-all">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                            <span>View LinkedIn Profile</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Copy-to-Clipboard Contact Cards -->
+                <div class="lg:col-span-6 space-y-4">
+                    <!-- Email Card -->
+                    <div class="p-4 sm:p-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <div class="text-xs font-mono text-slate-400">EMAIL ADDRESS</div>
+                            <div class="text-base sm:text-lg font-semibold text-white mt-0.5">afnan.akhtar@yahoo.com</div>
+                        </div>
+                        <button onclick="copyText('afnan.akhtar@yahoo.com', 'Email address')" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-xs font-semibold transition-colors shrink-0">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                            <span>Copy Email</span>
+                        </button>
+                    </div>
+
+                    <!-- Primary Phone Card -->
+                    <div class="p-4 sm:p-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <div class="text-xs font-mono text-slate-400">PRIMARY MOBILE / WHATSAPP</div>
+                            <div class="text-base sm:text-lg font-semibold text-white mt-0.5">+92 301 4665566</div>
+                        </div>
+                        <button onclick="copyText('+92 301 4665566', 'Primary phone number')" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors shrink-0">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                            <span>Copy Phone</span>
+                        </button>
+                    </div>
+
+                    <!-- Secondary Phone Card -->
+                    <div class="p-4 sm:p-5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <div class="text-xs font-mono text-slate-400">SECONDARY MOBILE</div>
+                            <div class="text-base sm:text-lg font-semibold text-white mt-0.5">+92 332 4198488</div>
+                        </div>
+                        <button onclick="copyText('+92 332 4198488', 'Secondary phone number')" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors shrink-0">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                            <span>Copy Phone</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200 dark:border-slate-800 py-8 text-center text-sm text-slate-500 dark:text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 Afnan Akhtar &bull; Principal Software Engineer. All rights reserved.</p>
+            <div class="flex items-center gap-6">
+                <a href="https://www.linkedin.com/in/afnan-akhtar-209043a3" target="_blank" rel="noopener noreferrer" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">LinkedIn</a>
+                <a href="#about" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Top &uarr;</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Logic -->
+    <script>
+        // --- 1. Data Definitions ---
+        const skillsData = [
+            {
+                category: "Backend Engineering",
+                accent: "text-brand-600 dark:text-brand-400",
+                skills: ["C#", ".NET", "ASP.NET Core", "ASP.NET MVC", "Web API", "Razor Pages", "ADO.NET", "Entity Framework Core", "LINQ"]
+            },
+            {
+                category: "Frontend Development",
+                accent: "text-sky-600 dark:text-sky-400",
+                skills: ["Angular", "JavaScript", "TypeScript", "jQuery", "HTML5", "CSS3", "Bootstrap", "AJAX"]
+            },
+            {
+                category: "Database & Data Modeling",
+                accent: "text-emerald-600 dark:text-emerald-400",
+                skills: ["Microsoft SQL Server", "T-SQL", "Stored Procedures", "Triggers", "Database Design", "DataReader", "DataAdapter", "DataSet"]
+            },
+            {
+                category: "Architecture & Security",
+                accent: "text-purple-600 dark:text-purple-400",
+                skills: ["RESTful APIs", "Microservices", "JWT Authentication", "Authorization", "Dependency Injection", "Web Services"]
+            },
+            {
+                category: "Messaging & Event Streaming",
+                accent: "text-amber-600 dark:text-amber-400",
+                skills: ["Apache Kafka", "Kafka Producers", "Kafka Consumers", "Event-Driven Architecture", "Event Streaming", "Asynchronous Messaging", "Microservices Integration"]
+            },
+            {
+                category: "AI & Prompt Engineering",
+                accent: "text-rose-600 dark:text-rose-400",
+                skills: ["Prompt Engineering", "Generative AI", "Claude", "GitHub Copilot", "AI-Assisted Development", "Prompt Optimization", "AI Code Generation & Review", "AI-Assisted Debugging"]
+            },
+            {
+                category: "Enterprise Integrations",
+                accent: "text-indigo-600 dark:text-indigo-400",
+                skills: ["Twilio", "DocuSign", "SignNow", "SMTP", "Facebook Marketing API", "Google Marketing API", "Bing Marketing API"]
+            },
+            {
+                category: "DevOps & Engineering Tools",
+                accent: "text-teal-600 dark:text-teal-400",
+                skills: ["Visual Studio", "VS Code", "Azure DevOps", "Git", "Postman", "Swagger / OpenAPI", "Production Debugging & Testing"]
+            }
+        ];
+
+        const experienceData = {
+            aircode: {
+                role: "Principal Software Engineer (.NET Core)",
+                company: "Aircode Technology",
+                period: "Sep 2024 – Present",
+                location: "Lahore, Pakistan (US Enterprise Client)",
+                project: "AirViewX — US-Based Enterprise CRM Platform",
+                summary: "Leading backend architecture, microservices, Apache Kafka event streaming, and AI-assisted development workflows for a multi-module US enterprise CRM platform.",
+                highlights: [
+                    "Architect and maintain AirViewX using C#, .NET, ASP.NET Core, Web API, Razor Pages, and SQL Server.",
+                    "Design scalable RESTful APIs and distributed services powering Ticket Management, Entity Management, Contract, SLA, Location, Procurement, and Workflow modules.",
+                    "Design and develop event-driven microservices using Apache Kafka (Producers & Consumers) for asynchronous service-to-service communication and troubleshoot distributed message flows.",
+                    "Implement JWT authentication/authorization, database components, and enterprise business rules with comprehensive Swagger/OpenAPI and Postman validation.",
+                    "Champion prompt engineering and AI-assisted software engineering (Claude & GitHub Copilot) to accelerate code generation, legacy codebase analysis, refactoring, debugging, and BRD/FSD technical documentation."
+                ],
+                tags: [".NET Core", "C#", "Apache Kafka", "Microservices", "SQL Server", "JWT", "Claude & Copilot"]
+            },
+            exd: {
+                role: "Team Lead / Principal Software Engineer",
+                company: "Excellence Delivered",
+                period: "Apr 2021 – Sep 2024",
+                location: "Lahore, Pakistan (US FinTech & CRM Client)",
+                project: "Ruvena CRM | Ruvena Service & Field Operations",
+                summary: "Led a cross-functional team of 10 engineers while remaining deeply hands-on in system architecture, ASP.NET Core, Angular, and bank-grade loan validation engines.",
+                highlights: [
+                    "Led a team of 10 engineers across architecture, code reviews, sprint delivery, and direct US client technical communication.",
+                    "Architected and delivered a US-based CRM and Loan Application platform using ASP.NET Core, Angular, and SQL Server.",
+                    "Built and maintained a configurable rule engine for bank-specific loan validation and multi-stage approval workflows.",
+                    "Engineered end-to-end CRM modules covering lead-to-opportunity conversion, proposals, work orders, field service appointments, and workflow automation.",
+                    "Integrated third-party enterprise APIs for digital signatures (DocuSign/SignNow), audio/video calling, SMS (Twilio), marketing campaigns, and document management."
+                ],
+                tags: ["Team Lead (10 Devs)", "ASP.NET Core", "Angular", "Rule Engine", "DocuSign", "Twilio", "SQL Server"]
+            },
+            universal: {
+                role: "Senior Software Engineer",
+                company: "Universalogix Solutions",
+                period: "Dec 2014 – Apr 2021",
+                location: "Lahore, Pakistan (Singapore Gov & Enterprise)",
+                project: "Infocare (Singapore Gov Healthcare) | eLeave | Allscript",
+                summary: "Core founding engineer on a Singapore government healthcare platform, building 13 full-stack modules and maintaining high-reliability enterprise web and Windows systems.",
+                highlights: [
+                    "Engineered Infocare, a Singapore government healthcare and eldercare product, from early architectural stages through production rollout.",
+                    "Developed 13 comprehensive application modules using C#, ASP.NET, LINQ, JavaScript, AJAX, HTML/CSS, and SQL Server.",
+                    "Owned backend development, complex T-SQL stored procedures, performance debugging, and direct client requirement sessions.",
+                    "Maintained and enhanced eLeave (enterprise employee leave management) and Allscript (magazine sales & distribution system), including web services and Windows components."
+                ],
+                tags: ["C#", "ASP.NET MVC", "LINQ", "SQL Server", "13 Modules Delivered", "Healthcare Domain"]
+            }
+        };
+
+        const projectsData = [
+            {
+                title: "AirViewX CRM",
+                category: "crm",
+                badge: "Enterprise CRM & Kafka",
+                client: "US Enterprise Platform (Aircode Technology)",
+                description: "Comprehensive enterprise CRM and operations suite featuring Ticket Management, Entity Management, Procurement, Location tracking, Contract/SLA governance, Audit Trail, and Workflow automation.",
+                tech: [".NET Core", "C#", "Apache Kafka", "Web API", "SQL Server", "Razor Pages"]
+            },
+            {
+                title: "Ruvena CRM & Loan Application",
+                category: "crm",
+                badge: "CRM & FinTech Rule Engine",
+                client: "US FinTech & Field Service (Excellence Delivered)",
+                description: "End-to-end CRM lifecycle, field service scheduling, and loan origination platform equipped with a dynamic bank-specific loan validation rule engine, digital signatures, and omnichannel communications.",
+                tech: ["ASP.NET Core", "Angular", "SQL Server", "DocuSign / SignNow", "Twilio"]
+            },
+            {
+                title: "Infocare Healthcare Suite",
+                category: "gov",
+                badge: "Singapore Government Product",
+                client: "Singapore Healthcare Sector (Universalogix)",
+                description: "Mission-critical healthcare and old-age-home management platform built from inception across 13 specialized clinical, administrative, and operational modules.",
+                tech: ["C#", "ASP.NET", "LINQ", "SQL Server", "JavaScript", "AJAX"]
+            },
+            {
+                title: "eLeave Management System",
+                category: "enterprise",
+                badge: "HR & Workforce Ops",
+                client: "Enterprise HR Platform",
+                description: "Automated employee leave tracking, entitlement calculation, multi-tier approval workflows, and attendance reporting application.",
+                tech: ["C#", "ASP.NET", "SQL Server", "Web Services"]
+            },
+            {
+                title: "Allscript Sales Platform",
+                category: "enterprise",
+                badge: "Commercial & Subscription Ops",
+                client: "Publishing & Sales Operations",
+                description: "Enterprise magazine sales, subscription lifecycle, billing reconciliation, and Windows/Web service integration platform.",
+                tech: ["C#", ".NET", "SQL Server", "Windows Services"]
+            }
+        ];
+
+        // --- 2. Render Skills Matrix ---
+        function renderSkills(filterText = "") {
+            const grid = document.getElementById("skills-grid");
+            const query = filterText.trim().toLowerCase();
+            grid.innerHTML = "";
+
+            skillsData.forEach(group => {
+                const matchedSkills = query
+                    ? group.skills.filter(s => s.toLowerCase().includes(query) || group.category.toLowerCase().includes(query))
+                    : group.skills;
+
+                if (matchedSkills.length === 0) return;
+
+                const card = document.createElement("div");
+                card.className = "p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:border-brand-500/40 transition-all flex flex-col justify-between";
+                card.innerHTML = `
+                    <div>
+                        <h3 class="text-base font-bold ${group.accent} mb-4 flex items-center justify-between">
+                            <span>${group.category}</span>
+                            <span class="text-xs font-mono text-slate-400">${matchedSkills.length}</span>
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            ${matchedSkills.map(skill => `
+                                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200 border border-slate-200/60 dark:border-slate-700/60">
+                                    ${skill}
+                                </span>
+                            `).join("")}
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            if (grid.innerHTML === "") {
+                grid.innerHTML = `
+                    <div class="col-span-full p-8 text-center rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-500">
+                        No skills matched "<strong>${filterText}</strong>". Try searching for C#, Kafka, SQL, or Angular.
+                    </div>
+                `;
+            }
+        }
+
+        // --- 3. Render Experience Detail ---
+        function renderExperience(key) {
+            const data = experienceData[key];
+            const container = document.getElementById("experience-detail");
+            if (!data || !container) return;
+
+            container.innerHTML = `
+                <div class="space-y-6 animate-fadeIn">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-5">
+                        <div>
+                            <div class="text-xs font-mono text-brand-600 dark:text-brand-400 font-semibold uppercase tracking-wider">${data.project}</div>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mt-1">${data.role}</h3>
+                            <p class="text-sm font-medium text-slate-600 dark:text-slate-300 mt-0.5">${data.company} &bull; ${data.location}</p>
+                        </div>
+                        <span class="inline-flex self-start px-3 py-1.5 rounded-xl bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300 border border-brand-200 dark:border-brand-800 text-xs font-mono font-semibold shrink-0">
+                            ${data.period}
+                        </span>
+                    </div>
+
+                    <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                        ${data.summary}
+                    </p>
+
+                    <div class="space-y-3">
+                        <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 font-semibold">Key Architectural &amp; Delivery Achievements</h4>
+                        <ul class="space-y-2.5">
+                            ${data.highlights.map(item => `
+                                <li class="flex items-start gap-3 text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                                    <svg class="w-5 h-5 text-brand-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    <span>${item}</span>
+                                </li>
+                            `).join("")}
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-2">
+                        ${data.tags.map(tag => `
+                            <span class="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                                ${tag}
+                            </span>
+                        `).join("")}
+                    </div>
+                </div>
+            `;
+        }
+
+        // --- 4. Render Projects Showcase ---
+        function renderProjects(filter = "all") {
+            const grid = document.getElementById("projects-grid");
+            grid.innerHTML = "";
+
+            const filtered = filter === "all"
+                ? projectsData
+                : projectsData.filter(p => p.category === filter);
+
+            filtered.forEach(proj => {
+                const card = document.createElement("div");
+                card.className = "p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-brand-500/50 transition-all flex flex-col justify-between";
+                card.innerHTML = `
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-mono font-semibold bg-brand-50 dark:bg-brand-950/80 text-brand-700 dark:text-brand-300 border border-brand-200/70 dark:border-brand-800/70">
+                                ${proj.badge}
+                            </span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">${proj.title}</h3>
+                            <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mt-1">${proj.client}</p>
+                        </div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            ${proj.description}
+                        </p>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-1.5">
+                        ${proj.tech.map(t => `
+                            <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                                ${t}
+                            </span>
+                        `).join("")}
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // --- 5. Copy to Clipboard with Custom Toast Notification ---
+        function copyText(text, label) {
+            try {
+                const textarea = document.createElement("textarea");
+                textarea.value = text;
+                textarea.style.position = "fixed";
+                textarea.style.opacity = "0";
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand("copy");
+                document.body.removeChild(textarea);
+                showToast(`${label} copied: ${text}`);
+            } catch (err) {
+                showToast(`Could not copy ${label}. Please copy manually: ${text}`);
+            }
+        }
+
+        function showToast(message) {
+            const container = document.getElementById("toast-container");
+            const toast = document.createElement("div");
+            toast.className = "pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs sm:text-sm font-medium shadow-xl border border-slate-700 dark:border-slate-200 transition-all transform translate-y-2 opacity-0";
+            toast.innerHTML = `
+                <svg class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                <span>${message}</span>
+            `;
+            container.appendChild(toast);
+
+            requestAnimationFrame(() => {
+                toast.classList.remove("translate-y-2", "opacity-0");
+            });
+
+            setTimeout(() => {
+                toast.classList.add("opacity-0", "translate-y-2");
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        // --- 6. Event Listeners & Initialization ---
+        document.addEventListener("DOMContentLoaded", () => {
+            renderSkills();
+            renderExperience("aircode");
+            renderProjects("all");
+
+            // Theme Toggle
+            const themeToggle = document.getElementById("theme-toggle");
+            themeToggle.addEventListener("click", () => {
+                document.documentElement.classList.toggle("dark");
+            });
+
+            // Mobile Menu Toggle
+            const mobileBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            mobileBtn.addEventListener("click", () => {
+                mobileMenu.classList.toggle("hidden");
+            });
+            document.querySelectorAll(".mobile-nav-link").forEach(link => {
+                link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+            });
+
+            // Skill Search Input
+            document.getElementById("skill-search").addEventListener("input", (e) => {
+                renderSkills(e.target.value);
+            });
+
+            // Experience Tabs
+            document.querySelectorAll(".exp-tab").forEach(tab => {
+                tab.addEventListener("click", () => {
+                    document.querySelectorAll(".exp-tab").forEach(t => {
+                        t.classList.remove("active", "bg-white", "dark:bg-slate-900", "border-brand-500", "shadow-md");
+                        t.classList.add("bg-white/60", "dark:bg-slate-900/50", "border-slate-200", "dark:border-slate-800");
+                    });
+                    tab.classList.add("active", "bg-white", "dark:bg-slate-900", "border-brand-500", "shadow-md");
+                    tab.classList.remove("bg-white/60", "dark:bg-slate-900/50", "border-slate-200", "dark:border-slate-800");
+                    renderExperience(tab.dataset.exp);
+                });
+            });
+
+            // Project Filters
+            document.querySelectorAll(".proj-filter").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    document.querySelectorAll(".proj-filter").forEach(b => {
+                        b.classList.remove("bg-brand-600", "text-white", "shadow-sm");
+                        b.classList.add("bg-white", "dark:bg-slate-900", "text-slate-700", "dark:text-slate-300", "border", "border-slate-200", "dark:border-slate-800");
+                    });
+                    btn.classList.add("bg-brand-600", "text-white", "shadow-sm");
+                    btn.classList.remove("bg-white", "dark:bg-slate-900", "text-slate-700", "dark:text-slate-300", "border", "border-slate-200", "dark:border-slate-800");
+                    renderProjects(btn.dataset.filter);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
